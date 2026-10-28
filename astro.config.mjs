@@ -3,8 +3,8 @@ import { defineConfig, fontProviders } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 import mdx from '@astrojs/mdx';
 import cloudflare from '@astrojs/cloudflare';
-import alpinejs from '@astrojs/alpinejs';
-import icon from "astro-icon";
+// import alpinejs from '@astrojs/alpinejs';
+// import icon from "astro-icon";
 // import icon from "astro-icon";
 
 // https://astro.build/config
@@ -20,7 +20,7 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()]
   },
-  integrations: [mdx(), icon()],
+  integrations: [mdx()],
   adapter: cloudflare(),
   
   // MARKDOWN CONFIG
