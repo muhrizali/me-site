@@ -138,7 +138,7 @@ async function getDiaryCollection() {
 }
 
 const CONFIG = {
-    sectionItemsCount: 1,
+    sectionItemsCount: 5,
 };
 
 export { 
