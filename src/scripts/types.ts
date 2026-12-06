@@ -4,4 +4,4 @@ interface Metadata {
     description: string;
 }
 
-export { Metadata };
+export { type Metadata };

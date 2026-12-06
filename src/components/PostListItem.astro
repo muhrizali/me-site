@@ -5,7 +5,7 @@ import PostListItemBlogImage from './PostListItemBlogImage.astro';
 import PostListItemBookImage from './PostListItemBookImage.astro';
 import PostListItemProjectImage from './PostListItemProjectImage.astro';
 import PostListItemNoteImage from './PostListItemNoteImage.astro';
-import { CONFIG, ContentCollection, getPostRoute, getPostURL } from "../scripts/utils";
+import { CONFIG, type ContentCollection, getPostRoute, getPostURL } from "../scripts/utils";
 
 
 interface Props {
@@ -25,10 +25,10 @@ const postURL: string = getPostURL(postEntry);
     <a 
         href={postURL}
         class="flex flex-row gap-2">
-        { (postEntry.data.category === "BLOGS") && <PostListItemBlogImage postEntry={postEntry} /> }
+        <!-- { (postEntry.data.category === "BLOGS") && <PostListItemBlogImage postEntry={postEntry} /> } -->
         { (postEntry.data.category === "BOOKS") && <PostListItemBookImage postEntry={postEntry} /> }
-        { (postEntry.data.category === "PROJECTS") && <PostListItemProjectImage postEntry={postEntry} /> }
-        { (postEntry.data.category === "NOTES") && <PostListItemNoteImage postEntry={postEntry} /> }
+        <!-- { (postEntry.data.category === "PROJECTS") && <PostListItemProjectImage postEntry={postEntry} /> } -->
+        <!-- { (postEntry.data.category === "NOTES") && <PostListItemNoteImage postEntry={postEntry} /> } -->
         <PostListItemSection postEntry={postEntry} />
     </a>
 </li>

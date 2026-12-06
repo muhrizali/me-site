@@ -1,17 +1,78 @@
 ---
 title: "we accept the love we think we deserve"
-description: "The one where I talk about how the simple realization that a girl I have longed for didn't even liked me made me truly realized the meaning of this quote I read in a book about high-school students."
+description: "..."
 isDraft: false
 datePublished: "2026-09-20T18:15:00"
 dateModified: "2026-09-20T18:15:00"
 category: "BLOGS"
 tags:
-  - Love
-  - Meditation
+  - relationships
 
 imageSquare: "./images/we-accept-featured-square-image.jpg"
 imageLandscape: "./images/we-accept-featured-landscape-image.jpg"
 imageCaption: "we accept"
+---
+
+A few months back I read a book titled "The Perks Of Being A Flower". I had heard great things about this book and the adapted movie at that time. A couple hours in, I realized that this book was way different than the rest of young-adult landscape. In this article, I want to talk about a line in the book that has left me with something that I know, is going to stay with me forever.
+
+The book was about an awkward boy named Charlie moving to high-school, going through his adolescent life, making friends and learning about love. This is a book about growing up and learning some of the subtle and sometimes not-so-subtle things that are accepted around us. The thing that I now love about this book is that it is very grounded in the things that we see in our lives daily.
+
+When I finished reading it, I did not think about it much. I have not considered it any special than any other young-adult fiction written by USA writers (and how they portray their characters). But I constantly kept thinking about a quote in the book for weeks. A quote that seems very obvious and simple at first, but extremely profound when you carefully think about it.
+
+Now whenever I think of the book, I think of this sentence.
+
+## The Quote
+Charlie often had talks with his English teacher Bill, and he often shares some of the things going on in his life with him. But this time Charlie was being bothered by something very personal.
+
+Charlie had a sister who is in relationship with some guy. At one point, Charlie saw him hitting his sister on the face, based on something very trivial (she had said something to him). And Charlie kept thinking about it. He asks his sister about it and she told him not to tell her mother and father about it.
+
+When Charlie told Bill about this, he thinks about it for a few seconds with a serious look on his face. I cannot ever, like Charlie in the book, forget what Bill replied to him.
+
+> "Charlie, we accept the love we think we deserve."
+
+I mean like, I cannot imagine what was brother cooking up in his mind before dropping this bomb on Charlie. 
+
+## Something To Think About
+
+Following the context of the book at the time Bill said it, the meaning seems simple and obvious. But I don't think people give it enough thought. We don't think about it when we need it the most.
+
+People with low self-esteem and low self-respect often tolerate and keep up with bad relationships because deep down they do not believe they are worthy of a healthy, kind and affectionate relationship. Deep down they don't believe they deserve someone better than their current partner and often accept that the suffering is part of the journey.
+
+I have seen many many relationships around me. I have come across many family relatives and friends who are in relationships that shows this exact pattern. 
+
+First I am talking to a person (a relative or a friend) who I think is a great person and I think highly of them. Then I hear about their relationship with someone I know. And I go "What!? How could they accept him or her as a partner? They seem so out of place."
+
+I know what you are thinking. Getting to know people takes time and the things they show outside might not really be a reflection of how they feel inside. Relationships always seem different to the people that are not part of it.
+
+That thought seems to be humane. But this "understanding" does not cross my mind when I hear things about relationships like
+- The guy ignores his girl and little daughter most of the time when they are together at some event. He does not show affection, care or seem to have anything to do with them.
+- The guy always seems to be hanging out with other girls alone apart from his 6-years long-time girlfriend. And when he is confronted with it, he always lie to her in the face.
+- The guy just disappears from her girlfriend's life without any reason. No talk, no calls, no messages, just silence. She tries to reach him here and there and once in a while he responds back. He comes back a few years later and they get back together. 
+- The girl got a boyfriend during her time in college (apart from many boys in the past). But when it comes to actual commitment in the form of marriage, she just accepts the groom her parents have chosen for her. And the guy is just left behind as if he didn't exist.
+- The girl seems to be very active online in her conversations with the guy but never really shows anything when you are at the same place. From the look of it, you would have guessed that they don't know each other.
+
+These are just a few of all the relationships I have seen in my life in the last few years. But in all of these cases, there is always a partner who is being exploited while the other exploits.
+
+## The Chooser Person
+
+The kind of person a guy or girl chooses for himself or herself as a romantic partner shows how this guy or girl thinks about oneself. 
+
+When you are with someone who tortures you mentally and beats you almost every day, you are someone who does not have very high values (or even proper values) for yourself. It could also mean that deep down somewhere in your mind, you think you deserve this kind of treatment.
+
+Not going to lie, that does sound very sad and depressing. But the conditioning in our childhood years and adult conditioning done by the media has made this a reality we live in. Fortunately, the other side of the equation also holds true.
+
+You are with someone who shows you great care and affection, acts as a backbone for you in your struggles and shows unconditional love and respect. It shows that you have your values in the right place from the start (even higher than most people), you have immense respect for yourself and knows your worth.
+
+> _Treat a great woman like a queen and she would treat you like a king. The condition being that she should be a great woman first._
+> <cite>-- Ammi</cite>
+
+## the other side
+The quote also means that people with a high sense of themselves and great self-respect could do not see themselves having a relationship with someone who have very lower standards of life in comparison to them. The standards are usually measured by various factors like how the person presents themselves, how much they weight, how great they look, how they treat people around them, how much money they earn, what is their social standing, what are their family values and many more things.
+
+Basically, the person you like might not like you back because they don't think they deserve the kind of person you are. You are either 
+
+
+
 ---
 
 _Here we go again, another self-proclaimed and entitled broken lover going over how much pain he went through and how much "she" meant to him. Honestly, where do you people stop? Why can't you just go on with your life man?_

@@ -1,6 +1,6 @@
 @import "tailwindcss";
-@plugin "flowbite/plugin";
-@source "../../node_modules/flowbite";
+/* @plugin "flowbite/plugin"; */
+/* @source "../../node_modules/flowbite"; */
 
 /* THEMES */
 
@@ -134,11 +134,11 @@ body {
 }
 
 .writing p {
-    @apply typography-common mb-4;
+    @apply mb-4;
 }
 
 .writing a {
-    @apply typography-common text-primary decoration-2 active:decoration-primary hover:underline active:underline;
+    @apply text-primary decoration-2 active:decoration-primary hover:underline active:underline;
 }
 
 /* .writing figure figcaption p {
@@ -150,20 +150,20 @@ body {
 }
 
 .writing blockquote {
-    @apply px-4 py-2 mb-4 border-s-4 border-default-edge bg-surface-secondary;
+    @apply px-20 py-2 mb-4;
 }
 
 .writing blockquote p {
-    @apply typography-common italic text-pretty mb-4 last:mb-0 text-body-strong;
+    @apply mb-4 last:mb-0;
 }
 
-.writing blockquote figcaption {
-    @apply text-body-muted text-right mr-4;
+.writing blockquote cite {
+    @apply block not-italic font-medium font-mono text-right mr-4;
 }
 
 .writing ul,
 .writing ol {
-    @apply typography-common space-y-0.5 mb-4;
+    @apply space-y-2 mb-4;
 }
 
 .writing ul {
@@ -171,7 +171,7 @@ body {
 }
 
 .writing ol {
-    @apply ml-10 list-decimal list-outside;
+    @apply ml-6 list-decimal list-outside;
 }
 
 .writing code {

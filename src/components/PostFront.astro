@@ -14,9 +14,9 @@ const datePublished = DateTime.fromISO(frontmatter.datePublished).toFormat("LLL 
 const dateModified = DateTime.fromISO(frontmatter.dateModified).toFormat("LLL dd yyyy");
 ---
 
-<section class="w-full">
+<section class="w-full mb-5 border-b-2 border-default-edge">
     <h1
-        class="mb-4 text-3xl/tight tracking-normal text-pretty text-body-strong font-bold">
+        class="mt-5 mb-5 text-3xl/tight tracking-normal text-pretty text-body-strong font-bold">
         {frontmatter.title}
     </h1>
 
@@ -27,7 +27,7 @@ const dateModified = DateTime.fromISO(frontmatter.dateModified).toFormat("LLL dd
 
 
     <div
-        class="pb-4 mb-6 font-mono text-body-muted typography-common text-sm flex flex-col sm:flex-row gap-4 sm:gap-8 border-b-2 border-default-edge">
+        class="mb-5 font-mono text-body-muted typography-common text-sm flex flex-col sm:flex-row gap-4 sm:gap-8 border-b-0 border-default-edge">
         <div>
             <p class="font-medium text-primary">DATE</p>
             <p class="text-body">

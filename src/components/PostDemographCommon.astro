@@ -1,5 +1,4 @@
 ---
-import { getAllPostCategories,  getAllPostTags, getPostRoute, type ContentCollection } from "../scripts/utils";
 
 interface DemographItem {
     label: string;
@@ -20,10 +19,10 @@ const { categories = [], tags = [] } = Astro.props;
             {
                 (categories.length > 0) && (
                     <tr class="text-sm/tight">
-                        <th scope="row" class="hidden sm:table-cell w-20 max-w-20 p-1 font-bold font-mono text-body-muted whitespace-nowrap">
+                        <th scope="row" class="hidden sm:table-cell w-20 max-w-20 p-2 font-bold font-mono text-body-muted whitespace-nowrap">
                             TYPE
                         </th>
-                        <td class="p-1 flex flex-row flex-wrap gap-2">
+                        <td class="p-2 flex flex-row flex-wrap gap-2">
                             {
                                 categories.map(
                                     (category: DemographItem) => (
@@ -38,14 +37,14 @@ const { categories = [], tags = [] } = Astro.props;
             {
                 (tags.length > 0) && (
                     <tr class="text-sm/tight">
-                        <th scope="row" class="hidden sm:table-cell w-20 max-w-20 text-left p-1 font-bold font-mono text-body-muted whitespace-nowrap">
+                        <th scope="row" class="hidden sm:table-cell w-20 max-w-20 text-left p-2 font-bold font-mono text-body-muted whitespace-nowrap">
                             TAGS
                         </th>
-                        <td class="p-1 flex flex-row flex-wrap">
+                        <td class="p-2 flex flex-row flex-wrap">
                             {
                                 tags.map(
                                     (tagItem: DemographItem) => (
-                                        <a href={tagItem.link} class="inline-block tag-link m-0.5">#{tagItem.label}</a>
+                                        <a href={tagItem.link} class="inline-block tag-link mx-1">#{tagItem.label}</a>
                                     )
                                 )
                             }

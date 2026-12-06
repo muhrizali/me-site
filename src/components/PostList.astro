@@ -3,7 +3,7 @@ import PostListItem from "./PostListItem.astro";
 import LoadButton from "./LoadButton.astro";
 import * as _ from "lodash-es";
 import { getOurCollection, getPostRoute, CONFIG, type ContentCollection } from "../scripts/utils";
-import { CollectionEntry } from "astro:content";
+import { type CollectionEntry } from "astro:content";
 
 // Requires at least the `category` value
 // Along with optional `tag` value
@@ -15,12 +15,12 @@ interface Props {
     loadMore?: boolean;
 }
 
-let { category, tag = null, count = CONFIG.sectionItemsCount, sortby = null, loadMore = false } = Astro.props;
+let { category, tag = null, count = CONFIG.sectionItemsCount, loadMore = false } = Astro.props;
 
 
 let ROUTE = getPostRoute(category);
 
-let collection = await getOurCollection({category, tag, count, sortby});
+let collection = await getOurCollection({category, tag, count});
 let totalItems = (await getOurCollection({category, tag})).length;
 
 if (totalItems <= count) {
